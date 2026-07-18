@@ -3,7 +3,7 @@
 A reproducible interactive platform for designing, simulating, analysing, and communicating large-scale experimental adaptation studies in *Caenorhabditis remanei*.
 
 The application combines experimental design, population-genetic simulation, phenotypic forecasting, model benchmarking, power analysis, and literature-grounded interpretation in a single browser-based environment.
-
+<img width="1535" height="1024" alt="Adaptationforecasting observatory" src="https://github.com/user-attachments/assets/b9b4e9db-efca-4907-82e6-b6fb96b8971b" />
 ## Overview
 
 The project explores whether adaptive outcomes can be predicted prospectively from:
